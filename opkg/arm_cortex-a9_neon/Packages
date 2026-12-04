@@ -1,0 +1,12 @@
+Package: townjump
+Version: 0.1.48-r1
+Section: net
+Architecture: arm_cortex-a9_neon
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+License: AGPL-3.0-only
+URL: https://github.com/mesh-town/townjump
+Installed-Size: 4868584
+Filename: townjump_0.1.48-r1_arm_cortex-a9_neon.ipk
+Size: 2512305
+SHA256sum: 0ead00feb26cd7e09357e3dd71300438e6cb62f1d34a746c3614006072944d61
+Description: Single-binary Rust port of Holesail: share a local port over a peer-to-peer tunnel, reach it anywhere with one key. No server of your own.
